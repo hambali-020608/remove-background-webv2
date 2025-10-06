@@ -350,24 +350,7 @@ export default function App() {
 
               {/* Result Cards */}
               <div className="grid md:grid-cols-2 gap-6">
-                {/* Original */}
-                <div className="bg-slate-900/50 backdrop-blur-xl rounded-3xl border border-slate-800/50 shadow-2xl overflow-hidden">
-                  <div className="bg-gradient-to-r from-slate-800 to-slate-900 px-6 py-4 border-b border-slate-700/50">
-                    <h3 className="text-white font-semibold flex items-center gap-2">
-                      <ImageIcon className="w-5 h-5 text-slate-400" />
-                      Gambar Original
-                    </h3>
-                  </div>
-                  <div className="p-6">
-                    {console.log('result',uploadResult)}
-                    <img
-                      src={uploadResult.original}
-                      alt="Original"
-                      className="w-full h-auto rounded-xl shadow-lg"
-                    />
-                  </div>
-                </div>
-
+                
                 {/* Result with Custom Background */}
                 <div className="bg-slate-900/50 backdrop-blur-xl rounded-3xl border border-purple-800/50 shadow-2xl overflow-hidden">
                   <div className="bg-gradient-to-r from-purple-900 to-violet-900 px-6 py-4 border-b border-purple-700/50">
@@ -393,6 +376,24 @@ export default function App() {
                     />
                   </div>
                 </div>
+                {/* Original */}
+                <div className="bg-slate-900/50 backdrop-blur-xl rounded-3xl border border-slate-800/50 shadow-2xl overflow-hidden">
+                  <div className="bg-gradient-to-r from-slate-800 to-slate-900 px-6 py-4 border-b border-slate-700/50">
+                    <h3 className="text-white font-semibold flex items-center gap-2">
+                      <ImageIcon className="w-5 h-5 text-slate-400" />
+                      Gambar Original
+                    </h3>
+                  </div>
+                  <div className="p-6">
+                    {console.log('result',uploadResult)}
+                    <img
+                      src={uploadResult.original}
+                      alt="Original"
+                      className="w-full h-auto rounded-xl shadow-lg"
+                    />
+                  </div>
+                </div>
+
               </div>
 
               {/* Action Buttons */}
